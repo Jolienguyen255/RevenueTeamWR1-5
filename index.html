@@ -1793,10 +1793,7 @@
     delHandles.forEach(h => h.style.display = 'none');
 
     /* Strip contenteditable attrs from clone */
-    const html = '<!DOCTYPE html>\n' + document.documentElement.outerHTML
-      .replace(//g, '')
-      .replace(//g, '')
-      .replace(//g, '');
+    const html = '<!DOCTYPE html>\n' + document.documentElement.outerHTML;
 
     /* Restore */
     toolbar.style.display = '';
